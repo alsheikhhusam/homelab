@@ -6,10 +6,10 @@ appVersion: "1.0.0"
 
 dependencies:
   - name: kube-prometheus-stack
-    version: 93.3.0
+    version: 94.5.0
     repository: https://prometheus-community.github.io/helm-charts
   - name: loki
-    version: 21.2.3
+    version: 21.6.6
     repository: https://grafana-community.github.io/helm-charts
   - name: alloy
     version: 1.16.0
