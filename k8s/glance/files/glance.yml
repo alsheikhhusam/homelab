@@ -115,7 +115,6 @@ pages:
                 url: https://grafana.husamalsheikh.com
                 check-url: http://grafana.telemetry.svc.cluster.local:80
                 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/grafana.png
-          - type: hacker-news
 
       - size: small
         widgets:
