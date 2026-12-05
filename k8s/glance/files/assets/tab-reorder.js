@@ -1,4 +1,4 @@
-// Lets group-widget tabs (e.g. the subreddit tabs) be reordered by dragging,
+// Lets group-widget tabs be reordered by dragging,
 // with the same feel as Glance's to-do list: the grabbed tab follows the
 // cursor, a dashed decoy marks its slot and neighbours slide out of the way.
 // The order is saved per browser in localStorage and applied to titles +
